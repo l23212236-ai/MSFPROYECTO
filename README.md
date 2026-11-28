@@ -439,7 +439,7 @@ sys_caso = ctrl.tf(num_caso, den_caso)
 <a id="biologico"></a>
 ## Diagrama biológico
 
-![Diabetes mellitus tipo 2: resistencia a la insulina, y su circuito equivalente](./Diagrama_biologico.jpeg)
+![Diabetes mellitus tipo 2: resistencia a la insulina, y su circuito equivalente](./Diagrama_Biorender.jpg)
 
 El diagrama relaciona tres niveles de representación: (1) el **sistema biológico** (intestino, torrente sanguíneo, espacio plasma–intersticio, páncreas, tejidos periféricos con GLUT4 e hígado), (2) el **modelo conceptual** (ingesta, absorción, distribución, secreción de insulina, captación periférica y producción hepática) y (3) el **circuito equivalente** ($V_e$, $R_1$, $R_3$, $C$, $L$, $R_2$, $V_s$).
 
