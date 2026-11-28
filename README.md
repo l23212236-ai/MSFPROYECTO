@@ -1,5 +1,4 @@
-[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=Gussy-oda/MSFPProyecto)
-
+[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=l23212236-ai/MSFPROYECTO)
 
 # Proyecto — Modelado y control del sistema endócrino: diabetes mellitus tipo 2 (resistencia a la insulina)
 
