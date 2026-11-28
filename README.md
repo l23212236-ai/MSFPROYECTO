@@ -18,7 +18,6 @@ El caso de estudio representa de forma simplificada la **regulación de la gluce
 - Vanessa Yamileth Suarez Ceja — No. de control 23212236 — L23212236@tectijuana.edu.mx  
 - Gabriel Fernando Trejo Paz — No. de control 23212239 — L23212239@tectijuana.edu.mx  
 
-**Autor de los códigos y simulaciones (MATLAB, Simulink y Python):** Gustavo Ortega Odabachea  
 **Sede:** Blvd. Alberto Limón Padilla s/n, Tijuana, C. P. 22454, B. C., México.
 
 ---
@@ -233,7 +232,7 @@ $$
 F_s(t)=\frac{1}{R_2}\left[V_s(t)-L\frac{dF_s(t)}{dt}\right].
 $$
 
-Los desarrollos manuscritos se conservan en [`Analisis_matematico.pdf`](./Analisis_matematico.pdf). Los coeficientes coinciden con los bloques de función de transferencia de `Proyecto.slx` y con `Ortega23212223.py`.
+Los desarrollos manuscritos se conservan en [`Analisis_matematico.pdf`](./Analisis_matematico.pdf). Los coeficientes coinciden con los bloques de función de transferencia de `Proyecto.slx` y con `Suarez23212236.py`.
 
 [Volver al contenido](#contenido)
 
@@ -320,7 +319,7 @@ El subsistema **Caso** incorpora además el bloque *PID Controller* en retroalim
 
 ### Cuaderno de MATLAB
 
-[`Ortega23212223.mlx`](./Ortega23212223.mlx) abre el modelo, configura la simulación, recupera las señales y las grafica con la función `plotsignals`, que exporta la figura en PDF vectorial. Su exportación está en [`Ortega23212223.pdf`](./Ortega23212223.pdf).
+[`Suarez23212236.mlx`](./Suarez23212236.mlx) abre el modelo, configura la simulación, recupera las señales y las grafica con la función `plotsignals`, que exporta la figura en PDF vectorial. Su exportación está en [`Suarez23212236.pdf`](./Suarez23212236.pdf).
 
 ```matlab
 open_system('Proyecto')
@@ -405,7 +404,7 @@ $$
 | $C_r$ (propuesto) | $1\,\mu\mathrm{F}$ |
 | $R_e$ | $2141.7330\,\Omega$ |
 
-Con estos valores, $C_{PID}(s)=1/(0.002142\,s)$, idéntico al usado en `Ortega23212223.py`.
+Con estos valores, $C_{PID}(s)=1/(0.002142\,s)$, idéntico al usado en `Suarez23212236.py`.
 
 [Volver al contenido](#contenido)
 
@@ -414,7 +413,7 @@ Con estos valores, $C_{PID}(s)=1/(0.002142\,s)$, idéntico al usado en `Ortega23
 <a id="python"></a>
 ## Reproducción en Python
 
-[`Ortega23212223.py`](./Ortega23212223.py) utiliza `numpy`, `matplotlib` y `python-control`:
+[`Suarez23212236.py`](./Suarez23212236.py) utiliza `numpy`, `matplotlib` y `python-control`:
 
 1. Define el vector temporal y el escalón en $t=1\,\mathrm{s}$.
 2. Construye las funciones de transferencia del control y del caso con `ctrl.tf` y calcula sus polos con `np.roots`.
@@ -494,7 +493,7 @@ El resumen visual del proyecto incluye logos de la institución, carrera, asigna
 | Polos | $-6.6674;\ -14\,998.3326$ | $-0.9167;\ -21\,818.1742$ | $-21\,854.19;\ -388.37;\ -1.0002$ |
 | Estabilidad | Estable | Estable | Estable |
 
-Los valores de lazo abierto coinciden con el análisis manuscrito. Los polos de lazo cerrado y los valores de la columna del controlador provienen de la ejecución de `Ortega23212223.py`.
+Los valores de lazo abierto coinciden con el análisis manuscrito. Los polos de lazo cerrado y los valores de la columna del controlador provienen de la ejecución de `Suarez23212236.py`.
 
 Con $k_I=466.9116$, el lazo cerrado es
 
@@ -510,7 +509,7 @@ Al seguir como referencia la respuesta del control, el caso con controlador conv
 
 | Resultado | Archivo |
 |---|---|
-| Reporte del cuaderno MATLAB | [`Ortega23212223.pdf`](./Ortega23212223.pdf) |
+| Reporte del cuaderno MATLAB | [`Suarez23212236.pdf`](./Suarez23212236.pdf) |
 | Figura exportada por MATLAB/Simulink | [`Respuesta_matlab.pdf`](./Respuesta_matlab.pdf) |
 | Figura exportada por Python | [`step_python.pdf`](./step_python.pdf) |
 | Evidencia de sintonización | [`Propiedades_PID.jpeg`](./Propiedades_PID.jpeg) |
@@ -525,8 +524,8 @@ Las implementaciones solicitadas deben describir la misma dinámica:
 | Ecuaciones integro-diferenciales | `Proyecto.slx` → `Vs(t): Control EID` / `Caso EID` | Incluida |
 | Funciones de transferencia | `Proyecto.slx` → `Vs(t): Control FT` / `Caso FT` | Incluida |
 | Circuito equivalente | `Proyecto.slx` → `Vs(t): Control CE` / `Caso CE` (Simscape Electrical) | Incluida |
-| Cuaderno MATLAB | `Ortega23212223.mlx` | Incluida |
-| Código Python | `Ortega23212223.py` | Incluida |
+| Cuaderno MATLAB | `Suarez23212236.mlx` | Incluida |
+| Código Python | `Suarez23212236.py` | Incluida |
 
 Las diferencias entre MATLAB/Simulink y Python pueden atribuirse a:
 
@@ -626,9 +625,9 @@ flowchart TD
 ```text
 .
 ├── README.md                              # Reporte y guía de reproducción
-├── Ortega23212223.mlx                     # Cuaderno MATLAB
-├── Ortega23212223.pdf                     # Exportación del cuaderno
-├── Ortega23212223.py                      # Implementación Python
+├── Suarez23212236.mlx                     # Cuaderno MATLAB
+├── Suarez23212236.pdf                     # Exportación del cuaderno
+├── Suarez23212236.py                      # Implementación Python
 ├── Proyecto.slx                           # Modelo Simulink/Simscape
 ├── Analisis_matematico.pdf               # Análisis matemático manuscrito
 ├── Ensayo_grafico.pdf                     # Ensayo gráfico (póster)
@@ -665,7 +664,7 @@ python -m pip install numpy matplotlib control
 
 ### Secuencia de reproducción en MATLAB/Simulink
 
-1. Colocar `Ortega23212223.mlx` y `Proyecto.slx` en el mismo directorio.
+1. Colocar `Suarez23212236.mlx` y `Proyecto.slx` en el mismo directorio.
 2. Abrir el cuaderno y verificar `StopTime = 10`, `Solver = ode15s` y `MaxStep = 1e-3`.
 3. Ejecutar todas las secciones.
 4. Revisar las señales `Ve`, `Vex`, `Vey` y `PID` en el *Workspace*.
@@ -674,7 +673,7 @@ python -m pip install numpy matplotlib control
 ### Secuencia de reproducción en Python
 
 ```bash
-python Ortega23212223.py
+python Suarez23212236.py
 ```
 
 Se imprimen las funciones de transferencia del control y del caso, sus polos, los valores de $C_r$ y $R_e$ y las funciones de transferencia del controlador y del lazo cerrado, y se genera `step_python.pdf`.
